@@ -1,0 +1,33 @@
+{
+  "name": "react-monggose",
+  "version": "1.0.0",
+  "description": "MERN STACK - KhoiStore E-commerce",
+  "main": "index.js",
+  "scripts": {
+    "server": "cd Backend && npm start",
+    "client": "cd neymarstore && npm start",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install-all": "npm install && cd Backend && npm install && cd ../neymarstore && npm install"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/duykhoi2212/MERN-STACK-KhoiStore.git"
+  },
+  "keywords": [
+    "mern",
+    "ecommerce",
+    "mongodb",
+    "express",
+    "react",
+    "nodejs"
+  ],
+  "author": "Duy Khoi",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/duykhoi2212/MERN-STACK-KhoiStore/issues"
+  },
+  "homepage": "https://github.com/duykhoi2212/MERN-STACK-KhoiStore#readme",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
