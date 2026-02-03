@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+Backend/node_modules/
+neymarstore/node_modules/
+package-lock.json
+Backend/package-lock.json
+neymarstore/package-lock.json
+npm-debug.log*
+yarn-debug.log*
+
+# Environment variables
+.env
+Backend/.env
+neymarstore/.env
+.env.local
+.env.production
+
+# Build files
+build/
+dist/
+neymarstore/build/
+Backend/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
